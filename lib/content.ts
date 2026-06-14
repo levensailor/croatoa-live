@@ -44,7 +44,7 @@ export function getBioParagraphs(): string[] {
 }
 
 /** Visible bio ends at this phrase; remainder toggles via expand control. */
-export const bioTeaserEndMarker = "mumbling.";
+export const bioTeaserEndMarker = "any one genre.";
 
 export function getBioTeaserAndRest(): { teaser: string[]; rest: string[] } {
   const raw = getBioRaw();

@@ -199,6 +199,10 @@ export const heroSlideshowSlides: readonly HeroSlide[] = [
     filename: "croatoa-img-3875.jpg",
     alt: "CROATOA on stage",
   },
+  {
+    filename: "croatoa-stache-20260522.jpg",
+    alt: "CROATOA bassist Colin Kern live — Wilmington, NC",
+  },
 ] as const;
 
 /** First slide — Open Graph / metadata. */
