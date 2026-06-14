@@ -17,10 +17,9 @@ import {
   bookingEmail,
   cityRegion,
   heroSlideshowSlides,
-  albumReleaseDateLabel,
-  albumTitle,
+  headerAlbumPromoText,
+  hyperfollowUrl,
   siteLogoPath,
-  spotifyPresaveUrl,
 } from "@/lib/site-config";
 
 export default function HomePage() {
@@ -42,13 +41,12 @@ export default function HomePage() {
             />
           </div>
           <p className="header-presave">
-            {albumTitle} out {albumReleaseDateLabel} —{" "}
             <a
-              href={spotifyPresaveUrl}
+              href={hyperfollowUrl}
               target="_blank"
               rel="noopener noreferrer"
             >
-              Presave now
+              {headerAlbumPromoText}
             </a>
           </p>
         </div>
