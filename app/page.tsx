@@ -10,7 +10,7 @@ import { StreamingLogos } from "@/components/StreamingLogos";
 import { SpotifyEmbedHost } from "@/components/SpotifyEmbedHost";
 import { SpotifyPlayerProvider } from "@/components/SpotifyPlayerProvider";
 import { BioExpandable } from "@/components/BioExpandable";
-import { getBioTeaserAndRest } from "@/lib/content";
+import { getBioParagraphs } from "@/lib/content";
 import {
   artistDisplayName,
   artistTagline,
@@ -24,7 +24,7 @@ import {
 } from "@/lib/site-config";
 
 export default function HomePage() {
-  const { teaser: bioTeaser, rest: bioRest } = getBioTeaserAndRest();
+  const bioParagraphs = getBioParagraphs();
 
   return (
     <div className="shell">
@@ -111,7 +111,7 @@ export default function HomePage() {
               aria-labelledby="bio-heading"
             >
               <h2 id="bio-heading">Bio</h2>
-              <BioExpandable teaser={bioTeaser} rest={bioRest} />
+              <BioExpandable teaser={bioParagraphs} rest={[]} />
             </section>
           </div>
         </div>
