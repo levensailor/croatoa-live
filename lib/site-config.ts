@@ -196,6 +196,102 @@ export const heroSlideshowSlides: readonly HeroSlide[] = [
     filename: "croatoa-stache-20260522.jpg",
     alt: "CROATOA bassist Colin Kern live — Wilmington, NC",
   },
+  {
+    filename: "croatoa-album-release-1.jpg",
+    alt: "CROATOA album release — live",
+  },
+  {
+    filename: "croatoa-album-release-2.jpg",
+    alt: "CROATOA album release show",
+  },
+  {
+    filename: "croatoa-album-release-3.jpg",
+    alt: "CROATOA live — album release",
+  },
+  {
+    filename: "croatoa-album-release-4.jpg",
+    alt: "CROATOA performing live",
+  },
+  {
+    filename: "croatoa-album-release-5.jpg",
+    alt: "CROATOA on stage",
+  },
+  {
+    filename: "croatoa-album-release-6.jpg",
+    alt: "CROATOA live show",
+  },
+  {
+    filename: "croatoa-album-release-7.jpg",
+    alt: "CROATOA band live",
+  },
+  {
+    filename: "croatoa-album-release-8.jpg",
+    alt: "CROATOA in Wilmington, NC",
+  },
+  {
+    filename: "croatoa-album-release-9.jpg",
+    alt: "CROATOA live performance",
+  },
+  {
+    filename: "croatoa-album-release-10.jpg",
+    alt: "CROATOA album release — live",
+  },
+  {
+    filename: "croatoa-album-release-11.jpg",
+    alt: "CROATOA album release show",
+  },
+  {
+    filename: "croatoa-album-release-12.jpg",
+    alt: "CROATOA live — album release",
+  },
+  {
+    filename: "croatoa-album-release-13.jpg",
+    alt: "CROATOA performing live",
+  },
+  {
+    filename: "croatoa-album-release-14.jpg",
+    alt: "CROATOA on stage",
+  },
+  {
+    filename: "croatoa-album-release-15.jpg",
+    alt: "CROATOA live show",
+  },
+  {
+    filename: "croatoa-album-release-16.jpg",
+    alt: "CROATOA band live",
+  },
+  {
+    filename: "croatoa-album-release-17.jpg",
+    alt: "CROATOA in Wilmington, NC",
+  },
+  {
+    filename: "croatoa-album-release-18.jpg",
+    alt: "CROATOA live performance",
+  },
+  {
+    filename: "croatoa-album-release-19.jpg",
+    alt: "CROATOA album release — live",
+  },
+  {
+    filename: "croatoa-album-release-20.jpg",
+    alt: "CROATOA album release show",
+  },
+  {
+    filename: "croatoa-album-release-21.jpg",
+    alt: "CROATOA live — album release",
+  },
+  {
+    filename: "croatoa-album-release-22.jpg",
+    alt: "CROATOA performing live",
+  },
+  {
+    filename: "croatoa-album-release-23.jpg",
+    alt: "CROATOA on stage",
+  },
+  {
+    filename: "croatoa-album-release-24.jpg",
+    alt: "CROATOA live show",
+  },
 ] as const;
 
 /** First slide — Open Graph / metadata. */
