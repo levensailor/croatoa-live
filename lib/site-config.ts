@@ -292,6 +292,42 @@ export const heroSlideshowSlides: readonly HeroSlide[] = [
     filename: "croatoa-album-release-24.jpg",
     alt: "CROATOA live show",
   },
+  {
+    filename: "IMG_0506 Large.jpeg",
+    alt: "CROATOA live — Wilmington, North Carolina",
+  },
+  {
+    filename: "IMG_0507 Large.jpeg",
+    alt: "CROATOA performing live",
+  },
+  {
+    filename: "IMG_0522 Large.jpeg",
+    alt: "CROATOA on stage",
+  },
+  {
+    filename: "IMG_0523 Large.jpeg",
+    alt: "CROATOA live show",
+  },
+  {
+    filename: "IMG_0579 Large.jpeg",
+    alt: "CROATOA band live",
+  },
+  {
+    filename: "IMG_0900 Large.jpeg",
+    alt: "CROATOA in Wilmington, NC",
+  },
+  {
+    filename: "IMG_5657 Large.jpeg",
+    alt: "CROATOA live performance",
+  },
+  {
+    filename: "IMG_8263 Large.jpeg",
+    alt: "CROATOA performing live",
+  },
+  {
+    filename: "IMG_9101 Large.jpeg",
+    alt: "CROATOA on stage",
+  },
 ] as const;
 
 /** First slide — Open Graph / metadata. */
