@@ -19,12 +19,23 @@ export function HeroSlideshow({ slides, sizes }: HeroSlideshowProps) {
   useEffect(() => {
     if (slides.length < 2) return;
 
+    // Randomize initial slide client-side (hydration-safe: runs after mount)
+    setIndex(Math.floor(Math.random() * slides.length));
+
     let glitchTimer: ReturnType<typeof setTimeout> | undefined;
 
     const interval = setInterval(() => {
       setGlitching(true);
       glitchTimer = setTimeout(() => {
-        setIndex((current) => (current + 1) % slides.length);
+        setIndex((current) => {
+          if (slides.length < 2) return current;
+          let next = current;
+          // Pick random next index, never same as current
+          while (next === current) {
+            next = Math.floor(Math.random() * slides.length);
+          }
+          return next;
+        });
         setGlitching(false);
       }, GLITCH_MS);
     }, SLIDE_MS);
